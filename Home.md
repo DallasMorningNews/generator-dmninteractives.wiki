@@ -2,17 +2,17 @@
 
 This guide will walk you through using the DMN "interactives" app to create and publish custom web pages using the DMN house template.
 
-### Setting up your computer
+### 1) Setting up your computer
 
-### Starting a new project
+### 2) Starting a new project
 
-### Development directory
+### 3) Development directory
 
-### Working with HTML templates
+### 4) Working with HTML templates
 
-### Working with static files
+### 5) Working with static files
 
-### Publishing a project
+### 6) Publishing a project
 
 ### Restarting a project from an archive
 
