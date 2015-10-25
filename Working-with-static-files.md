@@ -104,3 +104,5 @@ There's also a png macro:
 <!-- For an image, dog.png -->
 {{ img.png('dog','A golden retriever') }}
 ```
+
+#### Next: [Publishing a project](Publishing-a-project)

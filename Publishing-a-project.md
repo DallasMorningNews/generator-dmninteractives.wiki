@@ -13,3 +13,5 @@ Go to the address at interactives.dallasnews.com/2015/your-project to review you
 #### Need to make changes? 
 
 Make them in your build directory, preview them in gulp, and then simply republish your project.
+
+#### Next: [Restarting a project](Restarting-a-project)

@@ -125,3 +125,5 @@ app.get("/page2.html", function (req, res) {
     res.sendFile("public/page2.html", {root: __dirname});
 });
 ```
+
+#### Next: [Working with static files](Working-with-static-files)

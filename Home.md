@@ -46,3 +46,5 @@ Ask a data or interactives team member to help you set up your computer, read th
 
 ### 7. [Restarting a project from an archive](Restarting-a-project)
 
+
+Also, checkout the [code cookbook](Code-blocks) for copy-paste code blocks.
