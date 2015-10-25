@@ -2,7 +2,7 @@
 
 This guide will walk you through using the DMN "interactives" app to create and publish custom web pages using the DMN house template.
 
-### 1. [Setting up your computer](/Setting-up-your-computer)
+### 1. [Setting up your computer](Setting-up-your-computer)
 
 ### 2. Starting a new project
 
