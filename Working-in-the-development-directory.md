@@ -9,7 +9,7 @@ Your project is separated into two main directories: a `build` and a `public` fo
 
 #### Build
 
-The `build` directory is the development directory. It contains un-minified stylesheets and scripts, raw images and html templates.
+The `build` directory contains un-minified stylesheets and scripts, raw images and html templates.
 
 It is your working directory where you'll write all your code and place all your static assets like CSS stylesheets and images.
 

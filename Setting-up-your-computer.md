@@ -12,13 +12,13 @@ $ npm -v
 
 You should see a version number printed.
 
-(If you're not yet familiar with working in the terminal, take a few minutes to watch an [introductory video](https://www.youtube.com/watch?v=-Vl4rpZVA6I) on the basics.)
+(If you're not yet familiar with working in the terminal, take a few minutes to watch an [introductory video](https://www.youtube.com/watch?v=-Vl4rpZVA6I) on the basics. It's not as scary as it seems.)
 
 ## Dependencies
 
 Once you have npm installed, you'll need to install several dependencies, including the dmninteractives generator.
 
-Be sure to install them globally like this (may need sudo privileges):
+Be sure to install them with npm globally like this (may need sudo privileges):
 
 ```bash
 $ npm install -g nodemon

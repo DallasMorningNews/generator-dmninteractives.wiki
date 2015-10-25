@@ -10,16 +10,25 @@ The purpose of the app is to boil down the often tedius setup and publishing ste
 
 Here are some of the major features of the app:
 
-- Scaffolds your project's development environment, shortcutting setup.
+- Scaffolds your project's development directory, shortcutting setup time.
 - Downloads and bundles your dependencies into single, minified files.
 - Compiles SCSS files.
-- Minifies CSS and JS files.
+- Bundles and minifies CSS and JS files.
 - Populates metatags from a JSON file for SEO.
 - Creates responsive image sets optimized for mobile devices.
-- Publishes your project to an Amazon S3 bucket.
-- Creates an archive of your development environment.
+- Publishes your project to an Amazon S3 bucket (our cloud).
+- Creates an archive of your development directory so you or anyone else can pick up your project exactly where you left it.
 
-This guide will walk you through using the app to create and publish custom webpages using the DMN house template.
+#### Who is this app for?
+
+This app is principally designed for people who create "interactive" pages as part of their regular work. It's built with lots of helpers to expedite many of the repetitive tasks they encounter on each project.
+
+**That said**, anyone with the capacity to learn basic HTML and CSS can learn to use this app to create and publish interactives. In fact, it will be significantly easier to learn to use this app than to learn all the parts of creating and publishing templates without it. That's the point.
+
+Ask a data or interactives team member to help you set up your computer, read this detailed guide carefully before you start a project and keep it handy during your work.
+
+----------
+
 
 ## Using the app
 
