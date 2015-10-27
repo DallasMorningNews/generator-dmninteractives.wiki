@@ -21,4 +21,6 @@ The generator will prompt you to enter a name for the project, a set of AWS acce
 
 The generator will then install all dependencies the app needs. After a minute or two, the generator will finish installing dependencies and open a browser that loads a live preview of your project.
 
+**Once your app is ready, be sure** to fill out `meta.json` with the information needed for metatagging your project.
+
 #### Next: [Working in the development directory](Working-in-the-development-directory)
