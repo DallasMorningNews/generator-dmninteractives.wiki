@@ -10,8 +10,8 @@ You'll see two templates, `base.html` and `index.html` as well as a `partials` f
     + [custom_head](#custom_head)
     + [custom_foot](#custom_foot)
     + [content](#content)
-    + [Code Cookbook](#code-cookbook)
-    + [Adding more pages](#adding-more-pages)
+- [Code Cookbook](#code-cookbook)
+- [Adding more pages](#adding-more-pages)
 
 ---
 
