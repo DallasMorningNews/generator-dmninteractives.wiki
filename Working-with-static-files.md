@@ -1,4 +1,4 @@
-Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `public/static` folder and can be referrenced by a relative address beginning with `static`. For example:
+Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `public/static` folder and can be referenced by a relative address beginning with `static`. For example:
 
 ```html
 <script type="text/javascript" src="static/js/myDataviz.js"></script>
@@ -22,9 +22,9 @@ It's always a good idea to bundle JS and CSS files into a single file to save yo
 
 The app is designed to do much of that work for you.
 
-Any javascript file or CSS stylesheet whose filename begins with an undersore, e.g., `_styles.css`, will be bundled by the app into a single file already included in the template. 
+Any javascript file or CSS stylesheet whose filename begins with a plus sign, e.g., `+styles.css`, will be bundled by the app into a single file already included in the template. 
 
-As a general rule, if your script or stylesheet should be applied across all pages, in your project, i.e., is a common script, it should be bundled. If it only applies to a single page in a multi-page project, then you may consider not bundling the file, in which case you can create arbitrary files without the underscore. These will be copied (and minified) as they are and will need to be linked to in the head or foot section of individual pages.
+As a general rule, if your script or stylesheet should be applied across all pages, in your project, i.e., a common script, it should be bundled. If it only applies to a single page in a multi-page project, then you may consider not bundling the file, in which case you can create free-standing files without the plus. These will be copied (and minified) as they are and will need to be linked to in the head or foot section of individual pages.
 
 **Important:** When bundling, all files are combined in alphabetical sort order. That means style rules in a stylesheet later down in the alphabetical order *may override* styles in a higher file.
 
@@ -55,9 +55,11 @@ JSON data is copied to the `public/static/js` folder, directly. You can referenc
 
 First, SASS/SCSS is awesome and incredibly easy to use. [Go try it!](http://sass-lang.com/guide)
 
-If an SCSS filename begins with an underscore, e.g., `_custom.scss`, the app will rendered it into the `build/static/css/common` and will bundle it with other stylesheets. 
+If an SCSS filename begins with a plus sign, e.g., `+custom.scss`, the app will rendered it into the `build/static/css/common` and will bundle it with other stylesheets. 
 
-If the filename does not begin with an underscore, the file will be rendered into the `build/static/css` directory and will not be bundled.
+If the filename does not begin with plus, the file will be rendered into the `build/static/css` directory and will not be bundled.
+
+If the file begins with an underscore, e.g., `_colors.scss`, sass will treat it as a partial and not render it.
 
 
 ## Images
