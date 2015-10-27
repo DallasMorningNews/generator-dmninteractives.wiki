@@ -5,6 +5,7 @@ Static files like CSS, JS and images should be placed in the `build/static` dire
 ```
 
 - [JS, CSS and SCSS](#js-css-scss)
+    + [Minifying static files](#minifying-static-files)
     + [Bundling static files](#bundling-static-files)
     + [Vendor scripts](#vendor-scripts)
     + [JSON data](#json-data)
@@ -15,6 +16,12 @@ Static files like CSS, JS and images should be placed in the `build/static` dire
 ---
 
 ## JS, CSS, SCSS
+
+#### Minifying static files
+
+All CSS and JS scripts are minified by the app when rendered into the `public` directory. 
+
+JS files are minified using UglifyJS2, but we've turned the variable name mangling off for debugging in development. 
 
 #### Bundling static files
 
