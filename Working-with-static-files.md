@@ -1,4 +1,4 @@
-Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `public/static` folder and can be referenced by a relative address beginning with `static`. For example:
+Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `preview/static` folder and can be referenced by a relative address beginning with `static`. For example:
 
 ```html
 <script type="text/javascript" src="static/js/myDataviz.js"></script>
@@ -17,12 +17,6 @@ Static files like CSS, JS and images should be placed in the `build/static` dire
 
 ## JS, CSS, SCSS
 
-#### Minifying static files
-
-All CSS and JS scripts are minified by the app when rendered into the `public` directory. 
-
-JS files are minified using UglifyJS2, but we've turned the variable name mangling off for debugging in development. 
-
 #### Bundling static files
 
 It's always a good idea to bundle JS and CSS files into a single file to save your reader multiple HTTP requests that can slow a page down, especially on mobile.
@@ -34,6 +28,12 @@ Any javascript file or CSS stylesheet whose filename begins with a plus sign, e.
 As a general rule, if your script or stylesheet should be applied across all pages, in your project, i.e., a common script, it should be bundled. If it only applies to a single page in a multi-page project, then you may consider not bundling the file, in which case you can create free-standing files without the plus. These will be copied (and minified) as they are and will need to be linked to in the head or foot section of individual pages.
 
 **Important:** When bundling, all files are combined in alphabetical sort order. That means style rules in a stylesheet later down in the alphabetical order *may override* styles in a higher file.
+
+#### Minifying static files
+
+All CSS and JS scripts are minified by the app during the publishing step and rendered into the `publish` directory. 
+
+JS files are minified using UglifyJS2, so be aware variable names will be mangled. 
 
 #### Vendor scripts
 
@@ -48,7 +48,7 @@ These files are loaded into the template **before** your custom scripts and styl
 
 #### JSON data
 
-JSON data is copied to the `public/static/js` folder, directly. You can reference these files in your code like this:
+JSON data is copied to the `preview/static/js` folder, directly. You can reference these files in your code like this:
 
 ```html
 <script type="text/javascript">
@@ -126,7 +126,7 @@ There's also a png macro:
 {{ img.png('dog','A golden retriever') }}
 ```
 
-**If you'd prefer not to resize your image**, simply give it a filename beginning with an underscore, e.g., `_myDog.jpg` and the app will copy the file to the public directory without resizing it.
+**If you'd prefer not to resize your image**, simply give it a filename beginning with an underscore, e.g., `_myDog.jpg` and the app will copy the file to the preview directory without resizing it.
 
 SVGs and all other image formats, i.e., not PNG or JPG, will be copied this way.
 

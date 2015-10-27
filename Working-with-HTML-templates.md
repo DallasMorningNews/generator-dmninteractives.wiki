@@ -130,12 +130,12 @@ For example:
 -------------------------------------------------------*/
 // Default page served at localhost:4000/
 app.get("/", function (req, res) {   
-    res.sendFile("public/index.html", {root: __dirname});
+    res.sendFile("preview/index.html", {root: __dirname});
 });
 
 // New page will be served at localhost:4000/page2.html
 app.get("/page2.html", function (req, res) {   
-    res.sendFile("public/page2.html", {root: __dirname});
+    res.sendFile("preview/page2.html", {root: __dirname});
 });
 ```
 
