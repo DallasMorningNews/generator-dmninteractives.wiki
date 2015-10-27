@@ -7,6 +7,12 @@ Your project is separated into two main directories: a `build` and a `public` fo
 
 (The `node_modules` directory contains programs used by the app. Nevermind it.)
 
+- [Build](#build)
+- [Public](#public)
+- [Gulp](#gulp)
+
+---
+
 #### Build
 
 The `build` directory contains un-minified stylesheets and scripts, raw images and html templates.

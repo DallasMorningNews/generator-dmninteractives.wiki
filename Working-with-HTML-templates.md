@@ -4,6 +4,17 @@ You'll see two templates, `base.html` and `index.html` as well as a `partials` f
 
 `base.html` and `index.html` are rendered together to create a single `index.html` page in the `publish` directory using Mozilla's [Nunjucks](https://mozilla.github.io/nunjucks/) templating language, which is pre-installed with the app.
 
+- [What is templating?](#what-is-templating)
+- [base.html](#basehtml)
+- [index.html](#indexhtml)
+    + [custom_head](#custom_head)
+    + [custom_foot](#custom_foot)
+    + [content](#content)
+    + [Code Cookbook](#code-cookbook)
+    + [Adding more pages](#adding-more-pages)
+
+---
+
 ### What is templating?
 
 Templating is a way of stripping out boilerplate code from your working files. 
@@ -57,9 +68,9 @@ That's only the start of what Nunjucks templating can do, but for most projects,
 If you're still having trouble working with template inheritance, check out a fuller explanation [here](http://jinja.pocoo.org/docs/dev/templates/#template-inheritance).
 
 
-### build.html
+### base.html
 
-Building on our simple example, `build.html` contains all the important boilerplate code for our templates, including things like: 
+Building on our simple example, `base.html` contains all the important boilerplate code for our templates, including things like: 
 
 - Masthead header and footer
 - Base theme stylesheets
@@ -100,7 +111,7 @@ Script tags are **already included** to your bundled dependency script files and
 
 Write all your HTML code here. It fills in all content between the masthead header and footer on the page.
 
-### Cookbook
+### Code Cookbook
 
 For code blocks you can simply copy and paste into your project, be sure to checkout the **[Code Cookbook](Cookbook)**.
 

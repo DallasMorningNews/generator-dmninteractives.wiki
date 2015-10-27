@@ -4,6 +4,16 @@ Static files like CSS, JS and images should be placed in the `build/static` dire
 <script type="text/javascript" src="static/js/myDataviz.js"></script>
 ```
 
+- [JS, CSS and SCSS](#js-css-scss)
+    + [Bundling static files](#bundling-static-files)
+    + [Vendor scripts](#vendor-scripts)
+    + [JSON data](#json-data)
+    + [SCSS](#scss)
+- [Images](#images)
+    + [Resizing images](#resizing-images)
+
+---
+
 ## JS, CSS, SCSS
 
 #### Bundling static files
@@ -18,7 +28,7 @@ As a general rule, if your script or stylesheet should be applied across all pag
 
 **Important:** When bundling, all files are combined in alphabetical sort order. That means style rules in a stylesheet later down in the alphabetical order *may override* styles in a higher file.
 
-#### Vendor scripts and stylesheets
+#### Vendor scripts
 
 When you generated your app, all your selected dependencies were put into the `build/static/vendor` folder. 
 
