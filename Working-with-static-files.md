@@ -1,12 +1,24 @@
-All static files should be placed in the `build/static` directory.
+Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `public/static` folder and can be referrenced by a relative address beginning with `static`. For example:
 
-As a rule, all scripts and stylesheets in this directory are minified and bundled to limit pageload time on the published page. 
+```html
+<script type="text/javascript" src="static/js/myDataviz.js"></script>
+```
 
-**Important:** When bundling script files or stylesheets, all files are combined in alphabetical sort order except where otherwise specified.
+## JS, CSS, SCSS
 
-All static files are rendered into the `public/static` folder.
+#### Bundling static files
 
-### Vendor
+It's always a good idea to bundle JS and CSS files into a single file to save your reader multiple HTTP requests that can slow a page down, especially on mobile.
+
+The app is designed to do much of that work for you.
+
+Any javascript file or CSS stylesheet whose filename begins with an undersore, e.g., `_styles.css`, will be bundled by the app into a single file already included in the template. 
+
+As a general rule, if your script or stylesheet should be applied across all pages, in your project, i.e., is a common script, it should be bundled. If it only applies to a single page in a multi-page project, then you may consider not bundling the file, in which case you can create arbitrary files without the underscore. These will be copied (and minified) as they are and will need to be linked to in the head or foot section of individual pages.
+
+**Important:** When bundling, all files are combined in alphabetical sort order. That means style rules in a stylesheet later down in the alphabetical order *may override* styles in a higher file.
+
+#### Vendor scripts and stylesheets
 
 When you generated your app, all your selected dependencies were put into the `build/static/vendor` folder. 
 
@@ -16,15 +28,6 @@ These files are minified and bundled into two files:
 
 These files are loaded into the template **before** your custom scripts and stylesheets so they can be overwritten.
 
-### Javascript files
-
-All javascript files put into this folder will be bundled into one file and minified before being rendered into `public/static/js`.
-
-This script is **already included** in the template at the foot of the HTML body in the `base.html` template.
-
-```html
-<script type="text/javascript" src="static/js/scripts.js"></script>
-```
 
 #### JSON data
 
@@ -38,40 +41,39 @@ JSON data is copied to the `public/static/js` folder, directly. You can referenc
 </script>
 ```
 
-### Stylesheets
-
-#### CSS
-
-CSS files, like all others, are minified and bundled into a single file. 
-
-This file is **already included** in the head section of the `base.html` template.
-
-```html
-<link rel="stylesheet" type="text/css" href="static/css/styles.css"/>
-```
-
 #### SCSS
 
-SCSS files are first rendered into CSS in the `build/static/css` directory. From there they are rendered into a single CSS file, minified with any other CSS files in `build/static/css` and copied to the `public/static/css` directory.
+First, SASS/SCSS is awesome and incredibly easy to use. [Go try it!](http://sass-lang.com/guide)
 
-**Note:** SCSS files are bundled *before* any standard CSS files, so mind the priority order of your style rules.
+If an SCSS filename begins with an underscore, e.g., `_custom.scss`, the app will rendered it into the `build/static/css/common` and will bundle it with other stylesheets. 
 
-### Images
+If the filename does not begin with an underscore, the file will be rendered into the `build/static/css` directory and will not be bundled.
 
-Images put in the build directory `build/static/img/` are automatically resized into responsive copies at 4 widths: 2400px, 1280px, 640px and 320px. To use the smaller-sized images on smaller screens, use the following `srcset` syntax in your image tags:
+
+## Images
+
+Put images in `build/static/img`.
+
+#### Resizing images
+
+It's always best to resize large images so that a reader loading your site on their mobile phone or tablet isn't taxing their data connection with unnecessarily large file sizes.
+
+The app does this for you.
+
+Images put in the build directory `build/static/img/` are automatically resized into responsive copies at 5 widths: 3000px, 2400px, 1800px, 1200px and 600px. To use the smaller-sized images on smaller screens, use the `srcset` syntax in your image tags:
 
 ```html
 <img 
-    src="static/img/cat.jpg"
-    alt="A black cat"
+    srcset="static/img/cat-600.jpg 600w, static/img/cat-1200.jpg 1200w, static/img/cat-1800.jpg 1800w, static/img/cat-2400.jpg 2400w, static/img/cat-3000.jpg 3000w"
     sizes="(min-width: 1px) 100vw, 100vw"
-    srcset="static/img/cat-320.jpg 320w, static/img/cat-640.jpg 640w, static/img/cat-1280.jpg 1280w, static/img/cat-2400.jpg 2400w"
+    src="static/img/cat-1800.jpg"
+    alt="A black cat"
 />
 ```
 
-#### img macro
+If that seems like a lot of code to write, **you're right!**
 
-As a convenience, you can use a Nunjucks [macro](https://mozilla.github.io/nunjucks/templating.html#import) to quickly fill out an `img` tag with the correct responsive attributes.
+For your convenience, you can use a Nunjucks [macro](https://mozilla.github.io/nunjucks/templating.html#import) to quickly fill out an `img` tag with the correct responsive attributes.
 
 ```html
 <!-- For an image, cat.jpg -->
@@ -82,16 +84,16 @@ Passing, first, the base filename (excluding the extension) and, second, the ALT
 
 ```html
 <img 
-    src="static/img/cat.jpg"
-    alt="A black cat"
-    class= ''
-    id = ''
+    srcset="static/img/cat-600.jpg 600w, static/img/cat-1200.jpg 1200w, static/img/cat-1800.jpg 1800w, static/img/cat-2400.jpg 2400w, static/img/cat-3000.jpg 3000w"
     sizes="(min-width: 1px) 100vw, 100vw"
-    srcset="static/img/cat-320.jpg 320w, static/img/cat-640.jpg 640w, static/img/cat-1280.jpg 1280w, static/img/cat-2400.jpg 2400w"
+    src="static/img/cat-1800.jpg"
+    alt="A black cat"
+    class = ""
+    id = ""
 />
 ```
 
-You can also explicitly set the `id`, `class` and `sizes` attribute on the created tag.
+You can also explicitly set the `id`, `class` and `sizes` attributes on the created tag.
 
 ```html
 <!-- For an image, cat.jpg -->
@@ -104,5 +106,9 @@ There's also a png macro:
 <!-- For an image, dog.png -->
 {{ img.png('dog','A golden retriever') }}
 ```
+
+**If you'd prefer not to resize your image**, simply give it a filename beginning with an underscore, e.g., `_myDog.jpg` and the app will copy the file to the public directory without resizing it.
+
+SVGs and all other image formats, i.e., not PNG or JPG, will be copied this way.
 
 #### Next: [Publishing a project](Publishing-a-project)

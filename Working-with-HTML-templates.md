@@ -100,7 +100,9 @@ Script tags are **already included** to your bundled dependency script files and
 
 Write all your HTML code here. It fills in all content between the masthead header and footer on the page.
 
-For code blocks you can simply copy and paste into your project, be sure to checkout the **[Code Cookbook](Code-blocks)**.
+### Cookbook
+
+For code blocks you can simply copy and paste into your project, be sure to checkout the **[Code Cookbook](Cookbook)**.
 
 ### Adding more pages
 

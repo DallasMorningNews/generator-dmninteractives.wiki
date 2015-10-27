@@ -27,24 +27,24 @@ This app is principally designed for people who create "interactive" pages as pa
 
 Ask a data or interactives team member to help you set up your computer, read this detailed guide carefully before you start a project and keep it handy during your work.
 
-----------
+---
 
 
 ## Using the app
 
-### 1. [Setting up your computer](Setting-up-your-computer)
+1. [Setting up your computer](Setting-up-your-computer)
 
-### 2. [Starting a new project](Starting-a-new-project)
+2. [Starting a new project](Starting-a-new-project)
 
-### 3. [Working in the development directory](Working-in-the-development-directory)
+3. [Working in the development directory](Working-in-the-development-directory)
 
-### 4. [Working with HTML templates](Working-with-HTML-templates)
+4. [Working with HTML templates](Working-with-HTML-templates)
 
-### 5. [Working with static files](Working-with-static-files)
+5. [Working with static files](Working-with-static-files)
 
-### 6. [Publishing a project](Publishing-a-project)
+6. [Publishing a project](Publishing-a-project)
 
-### 7. [Restarting a project from an archive](Restarting-a-project)
+7. [Restarting a project from an archive](Restarting-a-project)
 
 
-Also, checkout the [code cookbook](Code-blocks) for copy-paste code blocks.
+**Don't forget** to checkout the [Code Cookbook](Cookbook) for copy-paste code blocks.
