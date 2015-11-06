@@ -1,7 +1,7 @@
-Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `preview/static` folder and can be referenced by a relative address beginning with `static`. For example:
+Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `preview/static` folder and can be referenced by a relative address. For example:
 
 ```html
-<script type="text/javascript" src="static/js/myDataviz.js"></script>
+<script type="text/javascript" src="js/myDataviz.js"></script>
 ```
 
 - [JS, CSS and SCSS](#js-css-scss)
@@ -52,7 +52,7 @@ JSON data is copied to the `preview/static/js` folder, directly. You can referen
 
 ```html
 <script type="text/javascript">
-    $.getJSON( "static/js/data.json", function( data ) {
+    $.getJSON( "js/data.json", function( data ) {
         ...
     })
 </script>
@@ -71,7 +71,7 @@ If the file begins with an underscore, e.g., `_colors.scss`, sass will treat it 
 
 ## Images
 
-Put images in `build/static/img`.
+Put images in `build/static/images`.
 
 #### Resizing images
 
@@ -79,13 +79,13 @@ It's always best to resize large images so that a reader loading your site on th
 
 The app does this for you.
 
-Images put in the build directory `build/static/img/` are automatically resized into responsive copies at 5 widths: 3000px, 2400px, 1800px, 1200px and 600px. To use the smaller-sized images on smaller screens, use the `srcset` syntax in your image tags:
+Images put in the build directory `build/static/images/` are automatically resized into responsive copies at 5 widths: 3000px, 2400px, 1800px, 1200px and 600px. To use the smaller-sized images on smaller screens, use the `srcset` syntax in your image tags:
 
 ```html
 <img 
-    srcset="static/img/cat-600.jpg 600w, static/img/cat-1200.jpg 1200w, static/img/cat-1800.jpg 1800w, static/img/cat-2400.jpg 2400w, static/img/cat-3000.jpg 3000w"
+    srcset="images/cat-600.jpg 600w, images/cat-1200.jpg 1200w, images/cat-1800.jpg 1800w, images/cat-2400.jpg 2400w, images/cat-3000.jpg 3000w"
     sizes="(min-width: 1px) 100vw, 100vw"
-    src="static/img/cat-1800.jpg"
+    src="images/cat-1800.jpg"
     alt="A black cat"
 />
 ```
@@ -103,9 +103,9 @@ Passing, first, the base filename (excluding the extension) and, second, the ALT
 
 ```html
 <img 
-    srcset="static/img/cat-600.jpg 600w, static/img/cat-1200.jpg 1200w, static/img/cat-1800.jpg 1800w, static/img/cat-2400.jpg 2400w, static/img/cat-3000.jpg 3000w"
+    srcset="images/cat-600.jpg 600w, images/cat-1200.jpg 1200w, images/cat-1800.jpg 1800w, images/cat-2400.jpg 2400w, images/cat-3000.jpg 3000w"
     sizes="(min-width: 1px) 100vw, 100vw"
-    src="static/img/cat-1800.jpg"
+    src="images/cat-1800.jpg"
     alt="A black cat"
     class = ""
     id = ""

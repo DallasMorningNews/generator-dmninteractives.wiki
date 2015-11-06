@@ -27,6 +27,18 @@ $ npm install -g yo
 $ npm install -g generator-dmninteractives
 ```
 
-You'll also need to make sure you have installed [GraphicsMagick](http://www.graphicsmagick.org/README.html) in order to create responsive image sets.
+#### ImageMagick
+
+You'll also need to make sure you have installed [ImageMagick](http://www.imagemagick.org/script/index.php) in order to create responsive image sets.
+
+Mac OSX, install [Homebrew](http://brew.sh/), if you haven't yet, and then:
+```bash
+brew install imagemagick
+```
+
+Ubuntu:
+```bash
+apt-get install imagemagick
+```
 
 #### Next: [Starting a new project](Starting-a-new-project)
