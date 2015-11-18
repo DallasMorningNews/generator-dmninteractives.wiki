@@ -10,6 +10,19 @@ Gulp will minify your CSS and JS files and move all other assets into your `publ
 
 Go to the address at interactives.dallasnews.com/2015/your-project to review you project.
 
+#### Need to publish to a test directory first?
+
+Simply run:
+
+```bash
+$ gulp publish-test
+```
+
+This will create a `test/<your project>` directory.
+
+In order to keep the test directly clean, the next time you run `gulp-publish` this test directory **will be deleted**.
+
+
 #### Need to make changes? 
 
 Make them in your build directory, preview them in gulp, and then simply republish your project.
