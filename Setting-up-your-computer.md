@@ -41,4 +41,27 @@ Ubuntu:
 apt-get install imagemagick
 ```
 
+#### Updating the app
+
+Whenever updates are made to the interactives app by developers, you'll want to update your locally installed version, as well.
+
+Check which version of the app you have installed:
+
+```bash
+npm list -g --depth=0
+```
+
+Make sure your app matches the latest version on [npm](https://www.npmjs.com/package/generator-dmninteractives):
+
+```bash
+├── generator-dmninteractives@0.1.0
+```
+
+If it doesn't:
+
+```bash
+npm update -g generator-dmninteractives
+```
+
+
 #### Next: [Starting a new project](Starting-a-new-project)

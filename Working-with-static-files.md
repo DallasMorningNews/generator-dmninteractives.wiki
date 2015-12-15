@@ -130,4 +130,13 @@ There's also a png macro:
 
 SVGs and all other image formats, i.e., not PNG or JPG, will be copied this way.
 
+**Note:** Because resizing images is a time-consuming task, they are not processed as part of the default gulp queue when you run `gulp` (like SCSS files are, etc.). Instead, the app will watch for new images added to the `images/` folder and resize them individually **while gulp is running**. 
+
+If you place images in the folder while gulp *is not* running, you'll need to tell gulp explicitly to process them.
+
+```bash
+gulp img
+```
+
+
 #### Next: [Publishing a project](Publishing-a-project)
