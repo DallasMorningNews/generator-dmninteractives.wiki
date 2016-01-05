@@ -61,7 +61,7 @@ The `{%block%}` tag creates a placeholder we can open up in another file and fil
 {%endblock%}
 ```
 
-As we're working, then, these two files will be rendered together. The content in `index.html` will be placed within the code in `base.html`. 
+As we're working, then, these two files will be rendered together. The content in `index.html` blocks will replace the content in the `base.html` blocks. 
 
 That's only the start of what Nunjucks templating can do, but for most projects, that's all you'll need to understand.
 
