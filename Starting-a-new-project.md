@@ -15,7 +15,7 @@ Next, we'll use our dmninteractives generator to scaffold out our working direct
 $ yo dmninteractives
 ```
 
-The generator will prompt you to enter a name for the project, a set of AWS access keys for publishing (ask the data team) and select any other libraries you might need for your project.
+The generator will prompt you to enter a name for the project, a set of AWS access keys for publishing (ask the data team), a series of questions to help you fill out your metadata, and select any other libraries you might need for your project. You may leave some of the metadata questions blank and fill them in later in the meta.json file of your project folder.
 
 ![](initiate.png)
 
