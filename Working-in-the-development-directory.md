@@ -38,7 +38,7 @@ The app uses [gulp](http://gulpjs.com/), a node-based task runner, to take files
 
 Gulp also creates an interactive working environment, watching your `build` folder for changes as you code and re-rendering HTML templates and static files. It also creates a live link to your web browser (Chrome), which lets you preview your work.
 
-After you run the generator, gulp is started automatically and opens a browser tab with your live preview.
+After you run the generator, gulp is started automatically and opens a browser tab with your live preview. If not, you can open a new tab with _localhost:4000_
 
 You can exit gulp anytime by hitting `Ctrl+C` in your terminal.
 
