@@ -12,7 +12,7 @@ Static files like CSS, JS and images should be placed in the `build/static` dire
     + [SCSS](#scss)
 - [Images](#images)
     + [Resizing images](#resizing-images)
-
+- [Other assets](#other-assets)
 ---
 
 ## JS, CSS, SCSS
@@ -138,5 +138,8 @@ If you place images in the folder while gulp *is not* running, you'll need to te
 gulp img
 ```
 
+## Other assets
+
+Put all other assets -- video, audio and CSVs -- in the `build/static/assets` folder. They will be copied wholesale to `preview` and `publish`.
 
 #### Next: [Publishing a project](Publishing-a-project)
