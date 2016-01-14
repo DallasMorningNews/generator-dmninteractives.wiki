@@ -13,6 +13,7 @@ Static files like CSS, JS and images should be placed in the `build/static` dire
 - [Images](#images)
     + [Resizing images](#resizing-images)
 - [Other assets](#other-assets)
+
 ---
 
 ## JS, CSS, SCSS
