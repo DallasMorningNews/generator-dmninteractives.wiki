@@ -77,10 +77,11 @@ Linux
 $ fuser -k 3000/tcp
 ```
 
-mac
+Mac
 ```bash
 $ lsof -i tcp:3000
 ```
+
 #### Next: [Working with HTML templates](Working-with-HTML-templates)
 
 
