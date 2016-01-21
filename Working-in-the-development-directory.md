@@ -52,6 +52,35 @@ As long as gulp is running, any changes you make in the `build` directory will b
 
 **Important:** If you make any changes to your code while gulp *is not* running, these changes **will not** be picked up in your `publish` directory until the next time you run `gulp` and then `gulp publish`.
 
+#### Port blocking error
+
+The app uses `browser-sync` to allow you to preview pages on network connected devices. To make that happen, webpages are actually served on *two* ports, usually `3000` **and** `4000`. Occassionaly, when restarting `gulp`, you may get an error that looks like this:
+
+```bash
+Error: listen EADDRINUSE 127.0.0.1:3000
+    at Object.exports._errnoException (util.js:874:11)
+    at exports._exceptionWithHostPort (util.js:897:20)
+    at Server._listen2 (net.js:1234:14)
+    at listen (net.js:1270:10)
+    at net.js:1379:9
+    at GetAddrInfoReqWrap.asyncCallback [as callback] (dns.js:63:16)
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (dns.js:82:10)
+[14:35:18] [nodemon] app crashed - waiting for file changes before starting...
+```
+
+If you do, you'll need to clear the port process, which you may be able to do by killing the terminal session. 
+
+You can also kill port processes on the command line:
+
+Linux
+```bash
+$ fuser -k 3000/tcp
+```
+
+mac
+```bash
+$ lsof -i tcp:3000
+```
 #### Next: [Working with HTML templates](Working-with-HTML-templates)
 
 
