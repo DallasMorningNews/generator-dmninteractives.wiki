@@ -133,7 +133,7 @@ app.get("/", function (req, res) {
     res.sendFile("preview/index.html", {root: __dirname});
 });
 
-// New page "page2.html" will be served at localhost:4000/page2.html
+// New page, "page2.html," will be served at localhost:4000/page2.html
 app.get("/page2.html", function (req, res) {   
     res.sendFile("preview/page2.html", {root: __dirname});
 });
