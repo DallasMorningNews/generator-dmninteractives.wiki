@@ -4,6 +4,8 @@ Static files like CSS, JS and images should be placed in the `build/static` dire
 <script type="text/javascript" src="js/myDataviz.js"></script>
 ```
 
+**Note:** Static files that are no longer needed will need to be manually deleted from the preview and publish directories.   
+
 - [JS, CSS and SCSS](#js-css-scss)
     + [Minifying static files](#minifying-static-files)
     + [Bundling static files](#bundling-static-files)
