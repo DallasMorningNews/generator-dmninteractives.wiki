@@ -8,7 +8,7 @@ $ gulp publish
 
 Gulp will minify your CSS and JS files and move all other assets into your `publish` folder. Then a prompt will confirm what directory to upload the publish directory to in our `interactives.dallasnews.com` S3 bucket. Gulp will upload your project and zip up your working directory (excluding `aws.json`, for security) and deposit a compressed file at the root of the new project directory for safe keeping.
 
-Go to the address at interactives.dallasnews.com/2015/your-project to review you project.
+Go to the address at interactives.dallasnews.com/2016/your-project to review you project.
 
 #### Need to publish to a test directory first?
 
