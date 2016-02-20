@@ -4,6 +4,6 @@ Download the zip file created during the publishing step. (You can get it from t
 
 Create a folder in your usual development directory and unzip the contents in it. This creates a perfect copy of the development directory at the time the project was last published.
 
-Simply add a new `aws.json` credentials file and move to the projects root directory in your terminal to continue developing with `gulp`.
+Move to the project's root directory in your terminal and run `npm install` to install all the necessary dependencies for the project. Then simply add a new `aws.json` credentials file and continue developing with `gulp`.
 
 Republishing any changes with `gulp` will overwrite what was previously published.
