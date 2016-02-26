@@ -340,6 +340,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 
 ### Slideshows
 
+##### HTML
 ```html
 <!-- SLIDESHOW INSTRUCTIONS -->
 
@@ -394,7 +395,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 </div>
 <!-- end slideshow -->
 ```
-
+##### Javscript
 ```javascript
 //setting up variables for the slideshow
 
@@ -503,6 +504,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 
 ### Synopsis boxes
 
+#####HTML
 ```html
 <!-- TIPS FOR USING A SYNOPSIS BLOCK -->
 
@@ -520,6 +522,29 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 </div>
 ```
 
+#####JS
+```javascript
+$(".synopsis p").on("click", function() {
+		var shareURL = "&url=" + encodeURIComponent(window.location.href),
+			shareText = $(this).text(),
+			twitterTag = "dallasnews";
+			
+		var maxLength = 97 // maximum number of characters to extract
+
+		var trimmedText = shareText.substr(0, maxLength);
+
+		trimmedText = trimmedText.substr(0, Math.min(trimmedText.length, trimmedText.lastIndexOf(" ")))
+
+		trimmedText = trimmedText.slice(1);
+
+		trimmedText += " ... "
+
+		trimmedText = encodeURIComponent(trimmedText); 
+		
+		var shareLink = "http://twitter.com/intent/tweet?text=" + trimmedText + shareURL + "&via=" + twitterTag;
+		window.open(shareLink, "_blank");
+	})
+```
 ---
 
 ### Videos
