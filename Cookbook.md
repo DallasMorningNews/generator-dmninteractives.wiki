@@ -582,6 +582,7 @@ $(".synopsis p").on("click", function() {
 ```
 
 - NDN
+
 #####HTML
 ```html
 <div class="ndn_embed" data-config-widget-id="2" data-config-type="VideoPlayer/Single" 	data-config-tracking-group="90850" 	data-config-video-id="26283854" data-config-site-section="dallasnews"></div>
