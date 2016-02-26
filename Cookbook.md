@@ -582,7 +582,31 @@ $(".synopsis p").on("click", function() {
 ```
 
 - NDN
+#####HTML
 ```html
 <div class="ndn_embed" data-config-widget-id="2" data-config-type="VideoPlayer/Single" 	data-config-tracking-group="90850" 	data-config-video-id="26283854" data-config-site-section="dallasnews"></div>
 <!-- make sure to change the data-config-video-id number for your video -->
+```
+
+#####JS
+```javascript
+var $videoWrapper = ''
+
+	if ($('.ndn_embed')) {
+		$videoWrapper = $('.ndn_embed');
+		scaleVideo();
+	}
+
+		function scaleVideo() {
+
+			videoWidth = $videoWrapper.width(); //grabs the width of the video player
+			videoHeight = videoWidth * .5625; //sets a variable equal to 56.25% of the width (the correct aspect ratio for the videos)
+
+			$videoWrapper.css('height', videoHeight); //assings that height variable as the player's height in the css
+		}
+
+
+	$(window).resize(function() {
+		scaleVideo(); //runs the video aspect resizer when the width of the browser is changed
+	})
 ```
