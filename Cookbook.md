@@ -124,6 +124,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 
 ### Droplist
 
+#####HTML
 ```html
 <!-- TIPS FOR USING A DROP LIST -->
 
@@ -179,6 +180,26 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 	<p class="source">SOURCE: Source information goes here (you may be able to delete this element)</p> 
 
 </aside> 
+```
+
+#####JS
+```javascript
+
+var $dropHead = $('.dropList .dropHed'),
+		$dropTweet = $('.dropList .fa-twitter');
+
+	$dropHead.on('click', function(){
+		$(this).next(".dropText").slideToggle(200); 
+		$(this).find(".fa").toggleClass('fa-plus').toggleClass('fa-minus');
+	});
+
+	$dropTweet.on("click", function(){
+		var shareID = $(this).closest(".dropList").attr("id"),
+			shareURL = "&url="+encodeURIComponent(window.location.href + "#" + shareID),
+			shareText = encodeURIComponent($(this).closest(".dropList").find("h4").text()),
+			shareLink = "https://twitter.com/intent/tweet?text="+ shareText + shareURL + "&via=dallasnews";
+		window.open(shareLink, '_blank');
+	});
 ```
 
 ---
