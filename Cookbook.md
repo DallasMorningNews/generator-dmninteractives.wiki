@@ -361,6 +361,12 @@ var $dropHead = $('.dropList .dropHed'),
 
 ### Slideshows
 
+##### HTML (Somewhere in the head section)
+
+```html
+ 	<script src="http://interactives.templates.statics.s3.amazonaws.com/v1.0/js/jquery.swipe.min.js"></script> 
+```
+
 ##### HTML
 ```html
 <!-- SLIDESHOW INSTRUCTIONS -->
@@ -427,7 +433,7 @@ var $dropHead = $('.dropList .dropHed'),
 		$slideCutline = $('.slide .cutline'),
 		totalSlides = $('.slide').length,
 		$slideshow = $('.slideshow'),
-		slideHeight = $('.slide img').height();
+		slideHeight = $('.current img').height();
 
 	// checks which image we're on in the slideshow
 	// if it's the first, hide the previous button
@@ -435,6 +441,10 @@ var $dropHead = $('.dropList .dropHed'),
 	// else show the previous and last buttons 
 
 	function slidePosition() {
+
+		slideHeight = $('.current img').height();
+		$slideButton.css('top', ( (slideHeight / 2) - ($slideButton.height() / 2) ) )
+
 		if (slideCounter === 0) {
 			$previousButton.hide();
 		} else if ( slideCounter === (totalSlides - 1) ) {
@@ -505,8 +515,7 @@ var $dropHead = $('.dropList .dropHed'),
 	slidePosition();
 
 	//setting the slideshow button position to be halfway down the slideshow
-	console.log (slideHeight);
-	$slideButton.css('top', ( (slideHeight / 2) - ($slideButton.height() / 2) ) )
+	// $slideButton.css('top', ( (slideHeight / 2) - ($slideButton.height() / 2) ) )
 
 	//binding click and swipe events to the next and previous button
 
@@ -518,6 +527,13 @@ var $dropHead = $('.dropList .dropHed'),
 
 	$slideshow.on("swipeleft", swipeAdvance);
 	$slideshow.on("swiperight", swipeRewind);
+
+
+	$(window).resize(function() {
+		setTimeout(function() {
+			slidePosition() 
+		}, 250)
+	});
 ```
 
 
