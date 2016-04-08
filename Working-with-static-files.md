@@ -1,10 +1,10 @@
-Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `preview/static` folder and can be referenced by a relative address. For example:
+Static files like CSS, JS and images should be placed in the `build/static` directory. They will be rendered into the `public` folder and can be referenced by a relative address. For example:
 
 ```html
 <script type="text/javascript" src="js/myDataviz.js"></script>
 ```
 
-**Note:** Static files that are no longer needed will need to be manually deleted from the preview and publish directories.   
+**Note:** Static files that are no longer needed will need to be manually deleted from the public directory.   
 
 - [JS, CSS and SCSS](#js-css-scss)
     + [Minifying static files](#minifying-static-files)
@@ -48,10 +48,12 @@ These files are minified and bundled into two files:
 
 These files are loaded into the template **before** your custom scripts and stylesheets so they can be overwritten.
 
+Use [bower](http://bower.io/#getting-started) to install additional dependencies into this directory.
+
 
 #### JSON data
 
-JSON data is copied to the `preview/static/js` folder, directly. You can reference these files in your code like this:
+JSON data is copied to the `public/js` folder, directly. You can reference these files in your code like this:
 
 ```html
 <script type="text/javascript">
