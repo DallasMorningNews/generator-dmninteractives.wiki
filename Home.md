@@ -2,6 +2,7 @@
 
 The DMN interactives app helps expedite creating and publishing custom stories and interactive features within our house template.
 
+
 #### Why an app?
 
 Using an app may seem like a lot of overhead for publishing a single webpage, but consider the entire process of creating and publishing that page.
@@ -48,3 +49,13 @@ Ask a data or interactives team member to help you set up your computer, read th
 
 
 **Don't forget** to checkout the [Code Cookbook](Cookbook) for copy-paste code blocks.
+
+---
+## Changelog
+`0.2.1`
+- Removes `preview` and `publish` directories. All `build` files rendered into `public` folder for publishing.
+- Uses [bower](http://bower.io/) to install dependencies. (You'll need to install `bower` via `npm install -g bower`, if you haven't.)
+- Caches published files so you won't need to re-upload files that haven't changed on subsequent uploads.
+- Uses sourcemaps for minified, uglified javascripts and stylesheets.
+
+---
