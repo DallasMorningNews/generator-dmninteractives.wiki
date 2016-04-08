@@ -23,6 +23,7 @@ Be sure to install them with npm globally like this (may need sudo privileges):
 ```bash
 $ npm install -g gulp
 $ npm install -g yo
+$ npm install -g bower
 $ npm install -g generator-dmninteractives
 ```
 
