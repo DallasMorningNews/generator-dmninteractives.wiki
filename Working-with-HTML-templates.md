@@ -115,28 +115,5 @@ Write all your HTML code here. It fills in all content between the masthead head
 
 For code blocks you can simply copy and paste into your project, be sure to checkout the **[Code Cookbook](Cookbook)**.
 
-### Adding more pages
-
-You can add more pages to your project in two steps.
-
-1. Add your file in the `build/templates` directory.
-2. Create a new ["route"](http://expressjs.com/guide/routing.html) in `app.js` to add your new page to the live preview.
-
-For example:
-
-```javascript
-/*-------------------------------------------------------
-            ROUTES
--------------------------------------------------------*/
-// Default page served at localhost:4000/
-app.get("/", function (req, res) {   
-    res.sendFile("preview/index.html", {root: __dirname});
-});
-
-// New page, "page2.html," will be served at localhost:4000/page2.html
-app.get("/page2.html", function (req, res) {   
-    res.sendFile("preview/page2.html", {root: __dirname});
-});
-```
 
 #### Next: [Working with static files](Working-with-static-files)
