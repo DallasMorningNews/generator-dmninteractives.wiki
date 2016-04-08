@@ -21,7 +21,6 @@ Once you have npm installed, you'll need to install several dependencies, includ
 Be sure to install them with npm globally like this (may need sudo privileges):
 
 ```bash
-$ npm install -g nodemon
 $ npm install -g gulp
 $ npm install -g yo
 $ npm install -g generator-dmninteractives
@@ -54,7 +53,7 @@ npm list -g --depth=0
 Make sure your app matches the latest version on [npm](https://www.npmjs.com/package/generator-dmninteractives):
 
 ```bash
-├── generator-dmninteractives@0.1.0
+├── generator-dmninteractives@0.2.0
 ```
 
 If it doesn't:
