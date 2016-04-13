@@ -52,6 +52,10 @@ Ask a data or interactives team member to help you set up your computer, read th
 
 ---
 ## Changelog
+`0.2.4`
+- Add `jshint` to javascript task queues.
+- Using custom comparator for image process caching via `gulp-changed`
+
 `0.2.1`
 - Removes `preview` and `publish` directories. All `build` files rendered into `public` folder for publishing.
 - Uses [bower](http://bower.io/) to install dependencies. (You'll need to install `bower` via `npm install -g bower`, if you haven't.)
