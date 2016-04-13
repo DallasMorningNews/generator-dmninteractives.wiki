@@ -52,7 +52,7 @@ Ask a data or interactives team member to help you set up your computer, read th
 
 ---
 ## Changelog
-`0.2.4`
+`0.2.3`
 - Add `jshint` to javascript task queues.
 - Using custom comparator for image process caching via `gulp-changed`
 
