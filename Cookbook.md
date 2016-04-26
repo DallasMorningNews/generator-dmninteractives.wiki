@@ -361,6 +361,28 @@ var $dropHead = $('.dropList .dropHed'),
 
 ### Slideshows
 
+There's two ways to use slideshows: Via the easyslide.js plugin, or the old, manual way. The plugin allows for multiple slideshows on the same page and is a little faster. The old way is old.
+
+#### THE NEW WAY
+
+First, go [here](https://github.com/DallasMorningNews/easyslide), and grab the easyslide.js file, and place it in your js file. You won't need the buttons, css, or index.html file from this repo if you are using the template. 
+
+Then, fill out the [easyslide form](http://interactives.dallasnews.com/tools/easyslide/) to get your custom html slideshow block.
+
+#####HTML (in your custom footer block)
+```html
+<script type="text/javascript" src="http://interactives.templates.statics.s3.amazonaws.com/v1.0/js/jquery.swipe.min.js"></script>
+<script type="text/javascript" src="js/easyslide.js"></script>
+```
+
+#####Javascript
+```javascript 
+$("#yourSlideshowId).easyslide();
+```
+
+
+#### THE OLD WAY
+
 ##### HTML (Somewhere in the head section)
 
 ```html
