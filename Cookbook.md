@@ -377,10 +377,10 @@ Then, fill out the [easyslide form](http://interactives.dallasnews.com/tools/eas
 
 #####Javascript
 ```javascript 
-$("#yourSlideshowId).easyslide();
+$("#yourSlideshowId").easyslide();
 ```
 
-
+<br />
 #### THE OLD WAY
 
 ##### HTML (Somewhere in the head section)
