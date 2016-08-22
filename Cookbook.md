@@ -317,6 +317,15 @@ var $dropHead = $('.dropList .dropHed'),
 <!-- end right image -->
 ```
 
+Mugshot
+```html
+<div class="mugBlock imageBlock clearFix">
+	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
+</div>
+<!--end inline image -->
+```
+
 ---
 
 ### Pull quotes
@@ -355,15 +364,6 @@ var $dropHead = $('.dropList .dropHed'),
 	<p class="attribution">Quote Attribution</p>
 </div>
 <!-- end right quote -->
-```
-
--Mugshot
-```html
-<div class="mugBlock imageBlock clearFix">
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
-	<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
-</div>
-<!--end inline image -->
 ```
 
 ---
