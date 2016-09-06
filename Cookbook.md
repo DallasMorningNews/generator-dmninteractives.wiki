@@ -4,7 +4,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 
 - [Ad blocks](#ad-blocks)
 - [Breakouts](#breakouts)
-- [Droplists](#droplist)
+- [drop-lists](#drop-list)
 - [Fact boxes](#fact-boxes)
 - [Graphics](#graphics)
 - [Pull quotes](#pull-quotes)
@@ -62,13 +62,13 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 
 - Two
 ```html
-<div class="twoAcross breakoutModule clearFix">
+<div class="two-across breakout-module clearfix">
 	<h5>Two Across Header</h5>
-	<div class="breakoutBox clearFix">
+	<div class="breakout-box clearfix">
 		<img src="images/defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula. Morbi malesuada semper velit ac hendrerit. Duis in sapien non sem condimentum lobortis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula.</p>
 	</div>
-	<div class="breakoutBox clearFix">
+	<div class="breakout-box clearfix">
 		<img src="images/defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula. Morbi malesuada semper velit ac hendrerit. Duis in sapien non sem condimentum lobortis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula.</p>
 	</div>					
@@ -78,17 +78,17 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 
 - Three
 ```html
-<div class="threeAcross breakoutModule clearFix">
+<div class="three-across breakout-module clearfix">
 	<h5>Three across header</h5>
-	<div class="breakoutBox clearFix">
+	<div class="breakout-box clearfix">
 		<img src="images/defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 	</div>
-	<div class="breakoutBox clearFix">
+	<div class="breakout-box clearfix">
 		<img src="images/defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 	</div>		
-	<div class="breakoutBox clearFix">
+	<div class="breakout-box clearfix">
 		<img src="images/defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. </p>
 	</div>					
@@ -98,21 +98,21 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 
 - Four
 ```html
-<div class="fourAcross breakoutModule clearFix">
+<div class="four-across breakout-module clearfix">
 <h5>Four across header</h5>
-<div class="breakoutBox clearFix">
+<div class="breakout-box clearfix">
 	<img src="images/defaultImage.jpg" alt="Fill this in">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 </div>
-<div class="breakoutBox clearFix">
+<div class="breakout-box clearfix">
 	<img src="images/defaultImage.jpg" alt="Fill this in">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 </div>		
-<div class="breakoutBox clearFix">
+<div class="breakout-box clearfix">
 	<img src="images/defaultImage.jpg" alt="Fill this in">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 </div>	
-<div class="breakoutBox clearFix">
+<div class="breakout-box clearfix">
 	<img src="images/defaultImage.jpg" alt="Fill this in">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. </p>
 </div>										
@@ -122,7 +122,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 
 ---
 
-### Droplist
+### DropList
 
 #####HTML
 ```html
@@ -131,50 +131,50 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 <!-- 
 	* Un-comment the call to the font-awesome css file in the head section of index.html for plus, minus, twitter icons to show up
 	* Make sure you un-comment the necessary code for drop list block in the customJS.js file. Look for the section labels in all caps
-	* Give your dropList a unique id that's relevant to the list content. (ex: fiveThings) This will allow tweets from the list to link back directly to the list 
-	* Each dropItem should only have one <p> of dropText
-	* If you need more than five items in your dropList, copy the last dropItem <div> as many times as needed. Remember to change the cardinal number
+	* Give your drop-list a unique id that's relevant to the list content. (ex: fiveThings) This will allow tweets from the list to link back directly to the list 
+	* Each drop-item should only have one <p> of drop-text
+	* If you need more than five items in your drop-list, copy the last drop-item <div> as many times as needed. Remember to change the cardinal number
 	* If you don't need to attribute this info to a source, remove the source <p> at the end of this code block
 	* When using a list, you don't need to include these commented instructions in the index.html file.  
 -->
 
-<aside class="dropList inlineBlock" id="fiveThings">
+<aside class="drop-list inline-block" id="five-things">
 
 	<h4>X things to know about subject here <i class="fa fa-twitter"></i></h4>
 
-	<div class="dropItem">
-		<div class="dropHed clearFix">
+	<div class="drop-item">
+		<div class="drop-hed clearfix">
 			<span class="cardinal">1</span><h5>First thing to know</h5><i class="fa fa-minus"></i>
 		</div>
-		<p class="dropText expandedText">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
+		<p class="drop-text expanded-text">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
 	</div>
 
-	<div class="dropItem">
-		<div class="dropHed clearFix">
+	<div class="drop-item">
+		<div class="drop-hed clearfix">
 			<span class="cardinal">2</span><h5>Second thing to know</h5><i class="fa fa-plus"></i>
 		</div>
-		<p class="dropText">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
+		<p class="drop-text">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
 	</div>
 
-	<div class="dropItem">
-		<div class="dropHed clearFix">
+	<div class="drop-item">
+		<div class="drop-hed clearfix">
 			<span class="cardinal">3</span><h5>Third thing to know</h5><i class="fa fa-plus"></i>
 		</div>
-		<p class="dropText">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
+		<p class="drop-text">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
 	</div>
 
-	<div class="dropItem">
-		<div class="dropHed clearFix">
+	<div class="drop-item">
+		<div class="drop-hed clearfix">
 			<span class="cardinal">4</span><h5>Fourth thing to know</h5><i class="fa fa-plus"></i>
 		</div>
-		<p class="dropText">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
+		<p class="drop-text">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
 	</div>
 
-	<div class="dropItem">
-		<div class="dropHed clearFix">
+	<div class="drop-item">
+		<div class="drop-hed clearfix">
 			<span class="cardinal">5</span><h5>Fifth thing to know</h5><i class="fa fa-plus"></i>
 		</div>
-		<p class="dropText">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
+		<p class="drop-text">Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. Pellentesque pharetra mattis luctus.</p>
 	</div>
 
 	<p class="source">SOURCE: Source information goes here (you may be able to delete this element)</p> 
@@ -185,18 +185,18 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 #####JS
 ```javascript
 
-var $dropHead = $('.dropList .dropHed'),
-		$dropTweet = $('.dropList .fa-twitter');
+var $dropHead = $('.drop-list .drop-hed'),
+		$dropTweet = $('.drop-list .fa-twitter');
 
 	$dropHead.on('click', function(){
-		$(this).next(".dropText").slideToggle(200); 
+		$(this).next(".drop-text").slideToggle(200); 
 		$(this).find(".fa").toggleClass('fa-plus').toggleClass('fa-minus');
 	});
 
 	$dropTweet.on("click", function(){
-		var shareID = $(this).closest(".dropList").attr("id"),
+		var shareID = $(this).closest(".drop-list").attr("id"),
 			shareURL = "&url="+encodeURIComponent(window.location.href + "#" + shareID),
-			shareText = encodeURIComponent($(this).closest(".dropList").find("h4").text()),
+			shareText = encodeURIComponent($(this).closest(".drop-list").find("h4").text()),
 			shareLink = "https://twitter.com/intent/tweet?text="+ shareText + shareURL + "&via=dallasnews";
 		window.open(shareLink, '_blank');
 	});
@@ -208,7 +208,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Left
 ```html
-<aside class="factBox sideBlock leftBlock">
+<aside class="fact-box side-block left-block">
 	<h5>About XXXX</h5>
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula. Morbi malesuada semper velit ac hendrerit. Duis in sapien non sem condimentum lobortis. </p>
 	<p>Vestibulum interdum, est vel elementum tincidunt, ante mauris tempus eros, commodo viverra arcu diam euismod erat. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Cras elementum nulla nunc, vitae venenatis magna fringilla nec. </p>
@@ -220,7 +220,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Right
 ```html
-<aside class="factBox rightBlock sideBlock">
+<aside class="fact-box right-block side-block">
 	<h5>About XXXX</h5>
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula. Morbi malesuada semper velit ac hendrerit. Duis in sapien non sem condimentum lobortis. </p>
 	<p>Vestibulum interdum, est vel elementum tincidunt, ante mauris tempus eros, commodo viverra arcu diam euismod erat. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Cras elementum nulla nunc, vitae venenatis magna fringilla nec. </p>
@@ -236,7 +236,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Left
 ```html
-<div class="leftBlock sideBlock graphicBlock">
+<div class="left-block side-block graphic-block">
     <h5>Graphic Headline</h5>
     <p>Graphic lead in text goes here. This can be removed if there isn't any</p>
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
@@ -247,7 +247,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Right
 ```html
-<div class="rightBlock sideBlock graphicBlock">
+<div class="right-block side-block graphic-block">
 	<h5>Graphic Headline</h5>
 	<p>Graphic lead in text goes here. This can be removed if there isn't any</p>
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
@@ -262,7 +262,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Double
 ```html
-<div class="imageBlock wideBlock doubleBlock clearFix">
+<div class="image-block wide-block double-block clearfix">
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Proin pharetra massa quis turpis scelerisque, ut pharetra enim semper. Integer congue lacus felis, sit amet accumsan neque suscipit feugiat. Aenean pretium mattis felis, a suscipit neque posuere ac.</p>
@@ -273,7 +273,7 @@ var $dropHead = $('.dropList .dropHed'),
 - Full
 ```html
 </section>
-	<div class="fullBlock imageBlock">
+	<div class="full-block image-block">
 		<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 		<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 	</div>
@@ -283,7 +283,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Inline
 ```html
-<div class="inlineBlock imageBlock">
+<div class="inline-block image-block">
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 </div>
@@ -292,7 +292,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Wide
 ```html
-<div class="wideBlock imageBlock">
+<div class="wide-block image-block">
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 </div>
@@ -301,7 +301,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Left
 ```html
-<div class="leftBlock imageBlock sideBlock">
+<div class="left-block image-block side-block">
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes in this spot here</p>
 </div>
@@ -310,7 +310,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 - Right
 ```html
-<div class="rightBlock imageBlock sideBlock">
+<div class="right-block image-block side-block">
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes right here.</p>
 </div>
@@ -319,7 +319,7 @@ var $dropHead = $('.dropList .dropHed'),
 
 Mugshot
 ```html
-<div class="mugBlock imageBlock clearFix">
+<div class="mug-block image-block clearfix">
 	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 </div>
@@ -332,7 +332,7 @@ Mugshot
 
 - Full
 ```html
-<div class="pullquote fullBlock">
+<div class="pullquote full-block">
 	<blockquote>A strategy to attract the middle class back to Dallas will be complex, but it is not impossible. After all, many believed that downtown couldn&rsquo;t be restored.</blockquote>
 	<p class="attribution">Quote Attribution</p>
 </div>
@@ -341,7 +341,7 @@ Mugshot
 
 - Inline
 ```html
-<div class="pullquote inlineBlock">
+<div class="pullquote inline-block">
 	<blockquote>A strategy to attract the middle class back to Dallas will be complex, but it is not impossible. After all, many believed that downtown couldn&rsquo;t be restored.</blockquote>
 	<p class="attribution">Quote Attribution</p>
 </div>
@@ -350,7 +350,7 @@ Mugshot
 
 - Left
 ```html
-<div class="pullquote sideBlock leftBlock">
+<div class="pullquote side-block left-block">
 	<blockquote>A strategy to attract the middle class back to Dallas will be complex, but it is not impossible. After all, many believed that downtown couldn&rsquo;t be restored.</blockquote>
 	<p class="attribution">Quote Attribution</p>
 </div>
@@ -359,7 +359,7 @@ Mugshot
 
 - Right
 ```html
-<div class="pullquote sideBlock rightBlock">
+<div class="pullquote side-block right-block">
 	<blockquote>A strategy to attract the middle class back to Dallas will be complex, but it is not impossible. After all, many believed that downtown couldn&rsquo;t be restored.</blockquote>
 	<p class="attribution">Quote Attribution</p>
 </div>
@@ -412,41 +412,41 @@ $("#yourSlideshowId").easyslide();
 	- If you want to be able to swipe through the slideshow on mobile, you must un-comment out the call for jquery swipe controls in the head section of the index file. This is found around line 56 of index.html  
 -->
 
-<div class="slideshow clearFix" id="slideshowA">
+<div class="slideshow clearfix" id="slideshowA">
 	<h5>Slideshow: Header goes here</h5>
-	<div class="slideContainer">
+	<div class="slide-container">
 		<div class="slide current" data-srcset="" data-default="images/defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="images/defaultImage.jpg" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide preSlide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="images/defaultImage.jpg" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide preSlide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide preSlide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide preSlide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide preSlide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<img class="nextButton slideButton" src="images/buttonRight.svg" alt="Click to advance slideshow" />
-		<img class="previousButton slideButton" src="images/buttonLeft.svg" alt="Click to rewind slideshow" />
+		<img class="next-button slide-button" src="images/buttonRight.svg" alt="Click to advance slideshow" />
+		<img class="previous-button slide-button" src="images/buttonLeft.svg" alt="Click to rewind slideshow" />
 		
 	</div>
 	<!-- end slideContainer -->
@@ -458,9 +458,9 @@ $("#yourSlideshowId").easyslide();
 //setting up variables for the slideshow
 
 	var slideCounter = 0,
-		$nextButton = $('.nextButton'),
-		$previousButton = $('.previousButton'),
-		$slideButton = $('.slideButton');
+		$nextButton = $('.next-button'),
+		$previousButton = $('.previous-button'),
+		$slideButton = $('.slide-button');
 		$slideCutline = $('.slide .cutline'),
 		totalSlides = $('.slide').length,
 		$slideshow = $('.slideshow'),
@@ -493,8 +493,8 @@ $("#yourSlideshowId").easyslide();
 
 	function advanceSlide() {
 		slideCounter ++;
-		$(this).siblings('.current').addClass('postSlide').removeClass('current');
-		$(this).siblings('.slide').eq(slideCounter).addClass('current').removeClass('preSlide');
+		$(this).siblings('.current').addClass('post-slide').removeClass('current');
+		$(this).siblings('.slide').eq(slideCounter).addClass('current').removeClass('pre-slide');
 		var defaultImage = $(this).siblings('.slide').eq(slideCounter + 1).data('default');
 		var srcset = $(this).siblings('.slide').eq(slideCounter + 1).data('srcset');
 		$(this).siblings('.slide').eq(slideCounter + 1).children('img').attr('src', defaultImage).attr('srcset', srcset);;
@@ -505,8 +505,8 @@ $("#yourSlideshowId").easyslide();
 
 		if (slideCounter < totalSlides -1 ) {
 			slideCounter ++;
-			$(this).children('.current').addClass('postSlide').removeClass('current');
-			$(this).children('.slide').eq(slideCounter).addClass('current').removeClass('preSlide');
+			$(this).children('.current').addClass('post-slide').removeClass('current');
+			$(this).children('.slide').eq(slideCounter).addClass('current').removeClass('pre-slide');
 			var defaultImage = $(this).children('.slide').eq(slideCounter + 1).data('default');
 			var srcset = $(this).children('.slide').eq(slideCounter + 1).data('srcset');
 			$(this).children('.slide').eq(slideCounter + 1).children('img').attr('src', defaultImage).attr('srcset', srcset);;
@@ -521,16 +521,16 @@ $("#yourSlideshowId").easyslide();
 
 	function rewindSlide() {
 		slideCounter --;
-		$(this).siblings('.current').addClass('preSlide').removeClass('current');
-		$(this).siblings('.slide').eq(slideCounter).addClass('current').removeClass('postSlide');
+		$(this).siblings('.current').addClass('pre-slide').removeClass('current');
+		$(this).siblings('.slide').eq(slideCounter).addClass('current').removeClass('post-slide');
 		slidePosition();
 	}
 
 	function swipeRewind() {
 		if (slideCounter > 0 ) {
 			slideCounter --;
-			$(this).children('.current').addClass('preSlide').removeClass('current');
-			$(this).children('.slide').eq(slideCounter).addClass('current').removeClass('postSlide');
+			$(this).children('.current').addClass('pre-slide').removeClass('current');
+			$(this).children('.slide').eq(slideCounter).addClass('current').removeClass('post-slide');
 			slidePosition();
 		}
 	}
@@ -582,7 +582,7 @@ $("#yourSlideshowId").easyslide();
 	* When using a list, you don't need to include these commented instructions in the index.html file.  
 -->
 
-<div class="inlineBlock synopsis">
+<div class="inline-block synopsis">
 	<h6>The Rundown</h6>
 	<p><i class="fa fa-twitter"></i> Quisque laoreet elit vitae turpis aliquet tincidunt. Nulla molestie vitae purus eget dignissim. Quisque blandit nibh lorem, non mollis velit rutrum ac. </p>
 	<p><i class="fa fa-twitter"></i> Vestibulum commodo consectetur enim, sit amet tincidunt nibh. Donec pharetra ex tortor, id posuere nisi pharetra sit amet. </p>
@@ -619,42 +619,11 @@ $(".synopsis p").on("click", function() {
 
 - YouTube
 ```html
-<div class="videoBlock">
-  <div class="videoWrapper">
+<div class="video-block">
+  <div class="video-wrapper">
 		<iframe width="1280" height="720" src="http://www.youtube.com/embed/D2S7HID7rEc" frameborder="0" allowfullscreen></iframe>  
 		<!-- change out iframe code with your youtube video -->
   </div>
 </div>
 <!-- end you tube video -->
-```
-
-- NDN
-
-#####HTML
-```html
-<div class="ndn_embed" data-config-widget-id="2" data-config-type="VideoPlayer/Single" 	data-config-tracking-group="90850" 	data-config-video-id="26283854" data-config-site-section="dallasnews"></div>
-<!-- make sure to change the data-config-video-id number for your video -->
-```
-
-#####JS
-```javascript
-var $videoWrapper = ''
-
-	if ($('.ndn_embed')) {
-		$videoWrapper = $('.ndn_embed');
-		scaleVideo();
-	}
-
-		function scaleVideo() {
-
-			videoWidth = $videoWrapper.width(); //grabs the width of the video player
-			videoHeight = videoWidth * .5625; //sets a variable equal to 56.25% of the width (the correct aspect ratio for the videos)
-
-			$videoWrapper.css('height', videoHeight); //assings that height variable as the player's height in the css
-		}
-
-
-	$(window).resize(function() {
-		scaleVideo(); //runs the video aspect resizer when the width of the browser is changed
-	})
 ```
