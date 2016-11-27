@@ -27,7 +27,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 	</div> 
 	<!-- end adBlock -->
 
-<section class="contentWell">
+<section class="content-well">
 ```
 
 - Middle
@@ -40,7 +40,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 	</div> 
 	<!-- end adBlock -->
 
-<section class="contentWell">
+<section class="content-well">
 ```
 
 - Bottom
@@ -53,7 +53,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 	</div> 
 	<!-- end adBlock -->
 
-<section class="contentWell">
+<section class="content-well">
 ```
 
 --- 
@@ -278,7 +278,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 		<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 	</div>
 	<!-- end full image -->
-<section class="contentWell">
+<section class="content-well">
 ```
 
 - Inline
