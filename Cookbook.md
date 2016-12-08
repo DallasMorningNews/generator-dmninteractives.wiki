@@ -12,6 +12,7 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 - [Slideshows](#slideshows)
 - [Synopsis boxes](#synopsis-boxes)
 - [Videos](#videos)
+- [Buttons](#buttons)
 
 ---
 
@@ -626,4 +627,18 @@ $(".synopsis p").on("click", function() {
   </div>
 </div>
 <!-- end you tube video -->
+```
+
+---
+
+### Buttons
+These are the default button styles for button tags. Consider these a starting point. Add iconography and adjust color to fit the tone of your style/message of your button.
+
+-Blue button (default)
+```
+<button class=".itn-btn">Click me</button>
+```
+-Red button
+```
+<button class=".itn-btn btn-red">Click me</button>
 ```
