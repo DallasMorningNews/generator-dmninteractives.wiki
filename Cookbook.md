@@ -66,11 +66,11 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 <div class="two-across breakout-module clearfix">
 	<h5>Two Across Header</h5>
 	<div class="breakout-box clearfix">
-		<img src="images/defaultImage.jpg" alt="Fill this in">
+		<img src="images/_defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula. Morbi malesuada semper velit ac hendrerit. Duis in sapien non sem condimentum lobortis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula.</p>
 	</div>
 	<div class="breakout-box clearfix">
-		<img src="images/defaultImage.jpg" alt="Fill this in">
+		<img src="images/_defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula. Morbi malesuada semper velit ac hendrerit. Duis in sapien non sem condimentum lobortis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. Mauris quis magna ligula.</p>
 	</div>					
 </div>
@@ -82,15 +82,15 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 <div class="three-across breakout-module clearfix">
 	<h5>Three across header</h5>
 	<div class="breakout-box clearfix">
-		<img src="images/defaultImage.jpg" alt="Fill this in">
+		<img src="images/_defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 	</div>
 	<div class="breakout-box clearfix">
-		<img src="images/defaultImage.jpg" alt="Fill this in">
+		<img src="images/_defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 	</div>		
 	<div class="breakout-box clearfix">
-		<img src="images/defaultImage.jpg" alt="Fill this in">
+		<img src="images/_defaultImage.jpg" alt="Fill this in">
 		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. </p>
 	</div>					
 </div>
@@ -102,19 +102,19 @@ Welcome to the DMN Interactives Cookbook. Spice up a project with any of the fol
 <div class="four-across breakout-module clearfix">
 <h5>Four across header</h5>
 <div class="breakout-box clearfix">
-	<img src="images/defaultImage.jpg" alt="Fill this in">
+	<img src="images/_defaultImage.jpg" alt="Fill this in">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 </div>
 <div class="breakout-box clearfix">
-	<img src="images/defaultImage.jpg" alt="Fill this in">
+	<img src="images/_defaultImage.jpg" alt="Fill this in">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 </div>		
 <div class="breakout-box clearfix">
-	<img src="images/defaultImage.jpg" alt="Fill this in">
+	<img src="images/_defaultImage.jpg" alt="Fill this in">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at.</p>
 </div>	
 <div class="breakout-box clearfix">
-	<img src="images/defaultImage.jpg" alt="Fill this in">
+	<img src="images/_defaultImage.jpg" alt="Fill this in">
 	<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In dignissim nisl ligula, at elementum ante rutrum at. </p>
 </div>										
 </div>
@@ -240,7 +240,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 <div class="left-block side-block graphic-block">
     <h5>Graphic Headline</h5>
     <p>Graphic lead in text goes here. This can be removed if there isn't any</p>
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="source">Source information</p>
 </div>
 <!-- end left graphic -->
@@ -251,7 +251,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 <div class="right-block side-block graphic-block">
 	<h5>Graphic Headline</h5>
 	<p>Graphic lead in text goes here. This can be removed if there isn't any</p>
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="source">Source information</p>
 </div>
 <!-- end right graphic -->
@@ -264,8 +264,8 @@ var $dropHead = $('.drop-list .drop-hed'),
 - Double
 ```html
 <div class="image-block wide-block double-block clearfix">
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Proin pharetra massa quis turpis scelerisque, ut pharetra enim semper. Integer congue lacus felis, sit amet accumsan neque suscipit feugiat. Aenean pretium mattis felis, a suscipit neque posuere ac.</p>
 </div>
 <!-- end double image block -->
@@ -275,7 +275,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 ```html
 </section>
 	<div class="full-block image-block">
-		<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+		<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 		<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 	</div>
 	<!-- end full image -->
@@ -285,7 +285,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 - Inline
 ```html
 <div class="inline-block image-block">
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 </div>
 <!--end inline image -->	
@@ -294,7 +294,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 - Wide
 ```html
 <div class="wide-block image-block">
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 </div>
 <!-- end wide image -->
@@ -303,7 +303,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 - Left
 ```html
 <div class="left-block image-block side-block">
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes in this spot here</p>
 </div>
 <!-- end left image -->
@@ -312,7 +312,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 - Right
 ```html
 <div class="right-block image-block side-block">
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes right here.</p>
 </div>
 <!-- end right image -->
@@ -321,7 +321,7 @@ var $dropHead = $('.drop-list .drop-hed'),
 Mugshot
 ```html
 <div class="mug-block image-block clearfix">
-	<img src="images/defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
+	<img src="images/_defaultImage.jpg" alt="ALT TEXT GOES HERE. DO NOT LEAVE UNEDITED">
 	<p class="cutline">Cutline goes here. You can remove this tag if you don't feel the lead image needs a cutline</p>
 </div>
 <!--end inline image -->
@@ -426,22 +426,22 @@ $("#yourSlideshowId").easyslide();
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/_defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/_defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/_defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
 
-		<div class="slide pre-slide" data-srcset="" data-default="images/defaultImage.jpg">
+		<div class="slide pre-slide" data-srcset="" data-default="images/_defaultImage.jpg">
 			<img srcset="" sizes="(min-width: 1500px) 1400px, 90vw" src="" alt="Alt text goes here" />
 			<p class="cutline">This is my cutline and it goes in this spot here</p>
 		</div>
