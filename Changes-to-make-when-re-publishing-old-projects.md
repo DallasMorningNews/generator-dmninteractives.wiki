@@ -35,5 +35,5 @@ $sans: Montserrat, "Gotham A", "Gotham B", Arial, sans-serif;
 ```
 In `base.scss`, `headers.scss`, and `footer.scss`, replace any font-family calls that include `'Gotham A', 'Gotham B'` with: 
 ```css
-  font-family: Montserrat, 'Gotham A', Montserrat, 'Gotham B', Arial, sans-serif;
+font-family: Montserrat, 'Gotham A', 'Gotham B', Arial, sans-serif;
 ```
